@@ -37,7 +37,7 @@ But like the starlight filling the sky
 I’ll choose to believe
 That my radiant life, too
 Is full of love`},
-{title:'Happy',note:[`This song came relatively easily, so there isn’t much of a story to tell about writing it. But something interesting happened while I was making the album.`,`In the demo, I put the intro and the vocal section in different keys to create a shift in atmosphere as the singing began. The AI kept the intro in the same key as the song, but retained the approach chord just before the verse that I had used for the modulation. In doing so, it preserved the effect I was after. It also changed instruments at that chord, making the effect even stronger.`,`I learned something.`],lyrics:`Before you go back home
+{title:'Happy with You',note:[`This song came relatively easily, so there isn’t much of a story to tell about writing it. But something interesting happened while I was making the album.`,`In the demo, I put the intro and the vocal section in different keys to create a shift in atmosphere as the singing began. The AI kept the intro in the same key as the song, but retained the approach chord just before the verse that I had used for the modulation. In doing so, it preserved the effect I was after. It also changed instruments at that chord, making the effect even stronger.`,`I learned something.`],lyrics:`Before you go back home
 Before we say goodbye
 Before we share a gentle kiss
 I want to hold you a little longer
@@ -54,7 +54,7 @@ I’m thankful because it’s you
 I’m thankful because it’s you
 A hundred years, a thousand years from now
 I’ll love you`},
-{title:'A Page of Scribbles',note:[`One night, back when I was still in my twenties, I was walking around Yeonnam-dong and Hongdae Station when four bars came to me: the lyric “I soothe the longing that washes over me without end,” and its melody.`,`To my ear, it belonged just before the bridge led into the chorus. I completed the song by adding bits of melody and lyrics on either side, gradually building outward.`,`Those four bars that first caught my imagination ended up being a less conspicuous part of the finished song, because the melodies I attached to them were more striking. That first idea is still there, just before the chorus begins.`,`The words and melody carry sadness, but I deliberately made the beat lively. Like someone who, overwhelmed by sadness or emotion, turns the music up and dances wildly. I wanted to capture something of that insane feeling.`],lyrics:`I woke with a splitting headache
+{title:'Scribbles',note:[`One night, back when I was still in my twenties, I was walking around Yeonnam-dong and Hongdae Station when four bars came to me: the lyric “I soothe the longing that washes over me without end,” and its melody.`,`To my ear, it belonged just before the bridge led into the chorus. I completed the song by adding bits of melody and lyrics on either side, gradually building outward.`,`Those four bars that first caught my imagination ended up being a less conspicuous part of the finished song, because the melodies I attached to them were more striking. That first idea is still there, just before the chorus begins.`,`The words and melody carry sadness, but I deliberately made the beat lively. Like someone who, overwhelmed by sadness or emotion, turns the music up and dances wildly. I wanted to capture something of that insane feeling.`],lyrics:`I woke with a splitting headache
 Without you, my throat feels dry
 I wipe away the tears I cried all night
 And all that’s left is emptiness
