@@ -22,7 +22,40 @@ You’re the only one I’ll love
 I write a message, then erase it again
 What could I say to make you like me more?
 I keep looking at the picture we took together
-I’ll dress up when I see you tomorrow`},
+I’ll dress up when I see you tomorrow
+
+It feels as though a star that sparkled in the night sky
+Has found its way into my heart
+First love
+I’ll love you to the ends of the earth
+
+Oh baby, keep your eyes on me
+Will you softly tell me that you love me?
+Oh baby, until that ocean runs dry
+You’re the only one I’ll love
+
+Oh baby, keep your eyes on me
+Will you softly tell me that you love me?
+Oh baby, until that ocean runs dry
+You’re the only one I’ll love
+
+A first love everyone has dreamed of at least once
+First love (first love)
+
+It feels as though a star that sparkled in the night sky
+Has found its way into my heart
+First love
+I’ll love you to the ends of the earth
+
+Oh baby, keep your eyes on me
+Will you softly tell me that you love me?
+Oh baby, until that ocean runs dry
+You’re the only one I’ll love
+
+Oh baby, keep your eyes on me
+Will you softly tell me that you love me?
+Oh baby, until that ocean runs dry
+You’re the only one I’ll love`},
 {title:'Curiosity',note:[`The title comes from Curiosity, the Mars rover. The lyrics made this song a long and difficult one to finish.`,`“There is so much in the world I don’t know / I don’t even know what life means.” After writing those lines, I got stuck. For years, I would return to the lyrics, only to give up again, leaving the song unfinished. How could I offer an answer in a few words and bring a song to a close when I didn’t even know the meaning of life? Why does any of this exist? I felt I had taken on something far too enormous.`,`One day, I finally stepped away from a question I couldn’t answer and changed direction. I decided to follow the night sky and the universe that appear at the beginning.`,`“Like the starlight filling the sky / I’ll choose to believe that my radiant life, too, is full of love.” I couldn’t offer an answer. Instead, I ended the song by saying I would believe what I wanted to believe.`],lyrics:`Where does the edge of the sky lead?
 Among all the stars filling the night
 Might one hold the world without pain I’ve dreamed of?
@@ -36,11 +69,31 @@ I don’t even know what life means
 But like the starlight filling the sky
 I’ll choose to believe
 That my radiant life, too
+Is full of love
+
+There is so much in the world I don’t know
+I don’t even know what life means
+But like the starlight filling the sky
+I’ll choose to believe
+That my radiant life, too
 Is full of love`},
-{title:'Happy with You',note:[`This song came relatively easily, so there isn’t much of a story to tell about writing it. But something interesting happened while I was making the album.`,`In the demo, I put the intro and the vocal section in different keys to create a shift in atmosphere as the singing began. The AI kept the intro in the same key as the song, but retained the approach chord just before the verse that I had used for the modulation. In doing so, it preserved the effect I was after. It also changed instruments at that chord, making the effect even stronger.`,`I learned something.`],lyrics:`Before you go back home
+{title:'Happy with You',note:[`This song came relatively easily, so there isn’t much of a story to tell about writing it. But something interesting happened while I was making the album.`,`In the demo, I put the intro and the vocal section in different keys to create a shift in atmosphere as the singing began. The AI kept the intro in the same key as the song, but retained the approach chord just before the verse that I had used for the modulation. In doing so, it preserved the effect I was after. It also changed instruments at that chord, making the effect even stronger.`,`I learned a thing or two from AI.`],lyrics:`Before you go back home
 Before we say goodbye
 Before we share a gentle kiss
 I want to hold you a little longer
+
+There never seems to be enough love
+As soon as we part, I miss you again
+On my way back home
+I already want to see you
+
+I’m happy because it’s you
+I’m happy because it’s you
+An ordinary day has become something to look forward to
+I’m thankful because it’s you
+I’m thankful because it’s you
+A hundred years, a thousand years from now
+I’ll love you
 
 There never seems to be enough love
 As soon as we part, I miss you again
@@ -86,6 +139,7 @@ If yesterday, when I let you go,
 And everything through today were a dream
 How wonderful that would be
 
+(It’s only been a day)
 It’s only been a day, and I miss you this much
 I don’t know how I’ll endure
 All the days still left ahead
@@ -231,7 +285,7 @@ Still sparkles in that same place
 An innocent first love lingers faintly
 Carried on a wistful breeze, brushing past me
 Like that summer`},
-{title:'Stray Cat',note:[`This version is closer to the original idea for Stray Cat.`,`I wanted to choose one song and show it in a form closer to its beginnings. Stray Cat changed the most as I reshaped the album’s styles, so it was the one I chose.`]},
-{title:'Believe',note:[`This track is a refined version of the demo that served as the basis for the AI-arranged version earlier in the album.`,`As I prepare this album in November 2026, the Korea Music Copyright Association is holding off on registering works made using AI. If I had written both music and lyrics alone, I would have released it and waited to see what happened. But this is a song I made together with Kangtae and Lee Won-seok.`,`We decided to add a track made without AI so the work could be registered. No singer would welcome having their singing compared with an AI voice, so I decided to sing it myself, as one of the composers. I have earned the right to sing this song strangely.`,`Years ago, I helped the late Lee Ho-jun, a legendary Korean pianist, at a recording studio in Bangbae-dong while also working on my own music. When he heard Believe, he asked me to open the piano track. That is how his piano performance became part of this recording.`]}
+{title:'Stray Cat (Bossa Nova)',note:[`This version is closer to the original idea for Stray Cat.`,`I wanted to choose one song and show it in a form closer to its beginnings. Stray Cat changed the most as I reshaped the album’s styles, so it was the one I chose.`]},
+{title:'Believe (Composer singing)',note:[`This track is a refined version of the demo that served as the basis for the AI-arranged version earlier in the album.`,`As I prepare this album in November 2026, the Korea Music Copyright Association is holding off on registering works made using AI. If I had written both music and lyrics alone, I would have released it and waited to see what happened. But this is a song I made together with Kangtae and Lee Won-seok.`,`We decided to add a track made without AI so the work could be registered. No singer would welcome having their singing compared with an AI voice, so I decided to sing it myself, as one of the composers. I have the right to sing it badly.`,`Years ago, I helped the late Lee Ho-jun, a legendary Korean pianist, at a recording studio in Bangbae-dong while also working on my own music. When he heard Believe, he asked me to open the piano track. That is how his piano performance became part of this recording.`]}
 ];
 EN[9].lyrics=EN[4].lyrics;EN[10].lyrics=EN[7].lyrics;
